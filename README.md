@@ -1,84 +1,50 @@
-# OBJECT17 · Протокол наблюдения
+# OBJECT17 — Observation Protocol
 
-**Хоррор от первого лица** · Godot 4.7.2 · GDScript · Windows x64
+## Game concept
 
-[**Скачать игру для Windows**](https://github.com/caps2arts/OBJECT17/releases/download/1.0/OBJECT17-Windows.zip) · [Исходный код](scripts/) · [Проект Godot в ZIP](https://github.com/caps2arts/OBJECT17/releases/download/1.0/OBJECT17-Godot.zip) · [Релиз 1.0](https://github.com/caps2arts/OBJECT17/releases/tag/1.0)
+OBJECT17 is a first-person 3D psychological survival horror game built in Godot using GDScript. The player explores a dark research facility, restores power, operates surveillance equipment and avoids a creature called the Warden in order to reach the evacuation elevator.
 
-В подземном комплексе под Тянь-Шанем отключилось питание. Вы — дежурный сектора Б. Чтобы добраться до лифта, нужно запустить генератор, проверить камеры и открыть шлюз 17. На той стороне ждёт Смотритель. **Пока вы смотрите на него, он неподвижен.**
+## Current progress
 
-![Смотритель в техническом коридоре сектора В](docs/play_warden.png)
+- [x] First-person movement, mouse look, sprinting, crouching and stamina.
+- [x] Flashlight with limited battery charge and replaceable batteries.
+- [x] Item collection, inventory, keycards, keys and readable documents.
+- [x] Interactive doors, a fuse-based power restoration puzzle and a generator.
+- [x] Surveillance terminal with two switchable camera feeds.
+- [x] Warden enemy that stops when observed and pursues the player when they look away.
+- [x] Two control panels that power the evacuation elevator, a capture state and an escape ending.
+- [x] Manual saving and loading, sound effects and graphics presets.
+- [ ] Full facility exploration: the current route is playable, but two doors in Sector B remain sealed.
+- [ ] More detailed character animations: body-part movement is implemented, but individual finger animation is not.
+- [ ] Testing on additional computers: the development build has been tested locally, but independent testing on other PCs is still pending.
 
-## Как запустить
+## Prototype screenshots
 
-Распакуйте архив **OBJECT17-Windows.zip** и откройте папку игры. Устанавливать Godot для игры не нужно.
+![The Warden in the corridor](play_warden.png)
 
-| Файл | С чего начнётся игра |
-| --- | --- |
-| **OBJECT17.exe** | Полная смена с аварийного поста сектора Б |
-| **DEMO.bat** | Быстрый показ Смотрителя сразу за шлюзом, с фонарём и отдельным сохранением |
+*Screenshot 1: The Warden freezes in the corridor while the player is looking directly at it. The HUD shows its observed state.*
 
-## Два сектора
+![Laboratory B-01](play_lab.png)
 
-| Сектор Б · Пост наблюдения | Сектор В · Изолятор |
-| --- | --- |
-| [![Изображение дежурного на мониторе КН–02](docs/play_cam2.png)](docs/play_cam2.png) | [![Камера изолятора К–17 под оранжевым светом](docs/play_chamber.png)](docs/play_chamber.png) |
-| Две камеры показывают комплекс в реальном времени. После проверки обоих каналов можно перевести питание на шлюз. | Запитайте лифт с двух пультов. Каждый пульт ненадолго останавливает погоню. После поимки включённые линии остаются в сети. |
+*Screenshot 2: The player explores laboratory B-01, one of the rooms containing equipment needed to restore elevator power. The HUD indicates that the Warden is moving.*
 
-<details>
-<summary>Ещё четыре кадра из игры</summary>
+## How one feature works
 
-| Инвентарь | Переход за шлюзом |
-| --- | --- |
-| ![Осмотр журнала смены](docs/play_inventory.png) | ![Вход в сектор В](docs/play_junction.png) |
-| **Лаборатория В–01** | **Эвакуационный лифт** |
-| ![Установка «Смещение»](docs/play_lab.png) | ![Зелёный коридор к лифту](docs/play_egress.png) |
+**Feature: The Warden's observation-based movement.**
 
-</details>
+- **File:** `scripts/game/warden.gd` (inside the Godot source archive)
+- **Function:** `hunt(dt, player, cameras, relays)`
 
-## Управление
+When the player enters the area beyond Gate 17, `scripts/game/wing.gd` activates the Warden and calls `hunt()` during gameplay. The function checks whether the player can see any of three points on the Warden's body. The `sees()` function in `scripts/game/surveillance.gd` checks the camera's viewing frustum and uses a physics ray to detect obstacles. If the Warden is visible, `frozen` becomes `true`, and the function returns before applying movement. Otherwise, unless temporarily stunned, the Warden follows a route towards the player using an AStar3D navigation graph when needed. It can capture the player at close range. The player sees the Warden stop when observed and advance when they turn away; the HUD indicates its current state.
 
-| Клавиши | Действие |
-| --- | --- |
-| WASD, мышь | Движение, обзор |
-| Shift, Ctrl или C | Бег, приседание |
-| E | Подобрать предмет, открыть дверь, использовать пульт |
-| F, R | Переключить фонарь, заменить батарею |
-| Tab или I | Открыть инвентарь |
-| ← и →, затем 2 | На терминале переключить камеры, затем подать питание на шлюз |
-| F5, F9 | Сохранить, загрузить |
-| Esc, Enter | Меню или выход из терминала, повтор после поимки |
+**Predicted change:** If the initial pursuit speed in `hunt()` is increased from `2.1` to `3.0`, the Warden will move faster when no control panels are active. This will give the player less time to escape after looking away, without changing the observation rule.
 
-## Открыть проект в Godot
+## Semester 2 roadmap
 
-1. Скачайте [проект версии 1.0](https://github.com/caps2arts/OBJECT17/releases/download/1.0/OBJECT17-Godot.zip) и распакуйте его либо клонируйте ветку **main**.
-2. В Godot 4.7.2 нажмите **Импорт** и выберите [project.godot](project.godot).
-3. Дождитесь импорта ресурсов и нажмите **F5**. Карта собирается при запуске, поэтому в редакторе у [главной сцены](scenes/test_maps/corridor.tscn) виден только корневой узел.
-
-### Где посмотреть код
-
-| Модуль | Что в нём реализовано |
-| --- | --- |
-| [Игровая сессия](scripts/game/session.gd) | Предметы, взаимодействия, цели и быстрый старт |
-| [Коридор](scripts/core/corridor.gd) и [сектор В](scripts/game/wing.gd) | Сборка карты, свет, пульты и эвакуация |
-| [Смотритель](scripts/game/warden.gd) | Поиск пути с AStar3D, проверка видимости, движение конечностей |
-| [Камеры](scripts/game/surveillance.gd) и [электросеть](scripts/game/grid.gd) | Видеопоток и переключение питания |
-| [Игрок](scripts/player/observer.gd) и [интерфейс](scripts/ui/hud.gd) | Управление, выносливость, фонарь, инвентарь и меню |
-| [Сохранения](scripts/game/save.gd) | Чтение и проверка состояния игры |
-
-<details>
-<summary>Проверка проекта из командной строки</summary>
-
-Запустите команды из каталога с project.godot. Если Godot не добавлен в PATH, укажите путь к исполняемому файлу движка.
-
-~~~sh
-godot --headless --import
-godot --headless --fixed-fps 60 -s tests/smoke.gd
-godot --headless --fixed-fps 60 -s tests/scenario.gd
-godot --headless --fixed-fps 60 -s tests/wing.gd
-~~~
-
-[Проверка моделей и игрока](tests/smoke.gd) · [Маршрут сектора Б](tests/scenario.gd) · [Погоня и эвакуация](tests/wing.gd)
-
-</details>
-
-[Модели персонажей](assets/characters/) · [Исходная модель Смотрителя в Blender](source_assets/blender/warden.blend) · [Авторы и лицензии материалов и звука](ASSET_LICENSES.md)
+| Feature | Description | Priority |
+| --- | --- | --- |
+| Facility expansion | Open the sealed doors and create additional rooms with new exploration objectives. | High |
+| Psychological horror events | Introduce changing lights, environmental disturbances and scripted scares. | High |
+| Warden improvements | Refine pursuit behavior, movement animations and encounter balancing. | High |
+| Story and atmosphere | Add more readable documents, environmental storytelling and ambient audio. | Medium |
+| Performance and playtesting | Test on different PCs and improve performance, accessibility and usability based on feedback. | Medium |
