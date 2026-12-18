@@ -1,0 +1,10 @@
+{
+  "id": "field",
+  "name": "Установка «Смещение»",
+  "category": "narrative",
+  "source": "source_assets/blender/field.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 26599
+}

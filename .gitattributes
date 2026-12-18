@@ -1,0 +1,8 @@
+* text=auto
+*.bat text eol=crlf
+*.gd text eol=lf
+*.glb binary
+*.blend binary
+*.wav binary
+*.png binary
+*.jpg binary

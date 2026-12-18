@@ -1,0 +1,71 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+DEVICE  (64, 64)
+PASS blackout
+PASS ray torch -> Взять  ·  Фонарь ФС–17
+PASS collected
+PASS ray spare -> Взять  ·  Элемент питания
+PASS empty cell
+PASS replacement
+PASS walk 6.40 actual 6.36
+PASS ray journal -> Читать  ·  Журнал смены
+PASS document
+PASS walk 3.12 actual 3.09
+PASS ray key -> Взять  ·  Ключ Б–04
+PASS walk 8.13 actual 8.15
+PASS ray storeroom -> Открыть  ·  Кладовая
+PASS walk 11.85 actual 11.87
+PASS ray story item -> Взять  ·  Детектор ДП–17
+PASS key opens store
+PASS walk 8.12 actual 8.07
+PASS ray close store -> Закрыть  ·  Кладовая
+PASS door closes
+PASS walk -8.26 actual -8.30
+PASS surface transitions
+PASS ray locked gate -> Шлюз 17  /  нет питания привода
+PASS interlock
+PASS walk -5.43 actual -5.40
+PASS ray fuse -> Взять  ·  Вставка ПН–17
+PASS ray badge -> Взять  ·  Пропуск сектора В
+PASS walk -6.78 actual -6.79
+PASS ray open panel -> ЩР–12  /  открыть щит
+PASS ray install fuse -> Установить ПН–17
+PASS generator online
+PASS walk -5.04 actual -5.00
+PASS ray terminal -> Терминал  /  подключиться
+PASS selected camera observation
+PASS inactive channel excluded
+PASS first feed
+PASS cannot skip second camera
+PASS CCTV frame cap
+PASS second feed
+PASS light circuit / render suspended
+PASS door circuit
+PASS walk -5.82 actual -5.85
+PASS ray lever back -> Рубильник  /  на камеры
+PASS lever reset
+PASS ray lever forward -> Рубильник  /  на шлюз
+PASS walk -3.25 actual -3.24
+PASS ray stop -> ГС–17  /  кнопка стоп
+PASS loss of power
+PASS ray restart -> ГС–17  /  кнопка пуска
+PASS power restored
+PASS walk -9.04 actual -9.08
+PASS ray open gate -> Открыть  ·  Шлюз 17
+PASS obstruction stops leaf
+PASS walk -8.10 actual -8.06
+PASS gate resumes
+PASS save open gate
+PASS walk -11.68 actual -11.69
+PASS sector V reached
+PASS load all systems
+PASS walk -12.23 actual -12.26
+PASS ray card door -> Открыть  ·  Аппаратная
+PASS walk -15.65 actual -15.69
+PASS optional room
+PASS overwrite + reload sector V
+PASS fresh scene restore
+PASS fresh scene door and pickups
+PASS reject incompatible save
+PASS pause input
+SCENARIO failures 0

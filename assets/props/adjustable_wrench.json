@@ -1,0 +1,11 @@
+{
+  "id": "adjustable_wrench",
+  "name": "Adjustable Wrench",
+  "category": "props",
+  "source": "source_assets/downloaded/adjustable_wrench/adjustable_wrench.gltf",
+  "author": "Mateusz Sadek",
+  "license": "CC0 1.0",
+  "origin": "download",
+  "triangles": 5390,
+  "url": "https://polyhaven.com/a/adjustable_wrench"
+}

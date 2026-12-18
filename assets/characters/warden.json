@@ -1,0 +1,10 @@
+{
+  "id": "warden",
+  "name": "Смотритель · К–17",
+  "category": "characters",
+  "source": "source_assets/blender/warden.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17",
+  "origin": "local",
+  "triangles": 10872
+}

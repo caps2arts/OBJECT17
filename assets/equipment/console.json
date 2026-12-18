@@ -1,0 +1,10 @@
+{
+  "id": "console",
+  "name": "Диспетчерский пульт",
+  "category": "equipment",
+  "source": "source_assets/blender/console.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 19383
+}

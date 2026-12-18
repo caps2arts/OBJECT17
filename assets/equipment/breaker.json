@@ -1,0 +1,10 @@
+{
+  "id": "breaker",
+  "name": "Рубильник",
+  "category": "equipment",
+  "source": "source_assets/blender/breaker.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17",
+  "origin": "local",
+  "triangles": 552
+}

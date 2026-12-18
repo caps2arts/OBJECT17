@@ -1,0 +1,10 @@
+{
+  "id": "fuse",
+  "name": "Плавкая вставка ПН–17",
+  "category": "equipment",
+  "source": "source_assets/blender/fuse.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17",
+  "origin": "local",
+  "triangles": 738
+}

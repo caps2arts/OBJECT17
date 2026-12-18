@@ -1,0 +1,12 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/game/item.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/narrative/detector.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "detector"
+title = "Детектор ДП–17"
+kind = 6
+description = "Опытный образец из кладовой. Измеряет расстояние до Смотрителя в секторе В. На пломбе номер 17."
+model = ExtResource("2")

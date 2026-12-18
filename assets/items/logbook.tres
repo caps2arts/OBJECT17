@@ -1,0 +1,12 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/game/item.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/equipment/logbook.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "logbook"
+title = "Журнал смены"
+kind = 5
+description = "04   /   РЕЗЕРВНАЯ ЛИНИЯ\n\nПлавкую вставку оставили на бочке напротив «Контура». Установить в ЩР–12 у шлюза. ГС–17 запустится автоматически.\n\nПроверить оба канала. Перевести нагрузку на привод и отойти от створки при открытии."
+model = ExtResource("2")

@@ -1,0 +1,10 @@
+{
+  "id": "detector",
+  "name": "Детектор ДП–17",
+  "category": "narrative",
+  "source": "source_assets/blender/detector.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 4786
+}

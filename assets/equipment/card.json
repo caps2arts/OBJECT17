@@ -1,0 +1,10 @@
+{
+  "id": "card",
+  "name": "Пропуск сектора В",
+  "category": "equipment",
+  "source": "source_assets/blender/card.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17",
+  "origin": "local",
+  "triangles": 698
+}

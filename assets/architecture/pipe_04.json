@@ -1,0 +1,10 @@
+{
+  "id": "pipe_04",
+  "name": "Ручная задвижка",
+  "category": "architecture",
+  "source": "source_assets/blender/pipe_04.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 3284
+}

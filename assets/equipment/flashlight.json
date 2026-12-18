@@ -1,0 +1,10 @@
+{
+  "id": "flashlight",
+  "name": "Фонарь ФС–17",
+  "category": "equipment",
+  "source": "source_assets/blender/flashlight.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17",
+  "origin": "local",
+  "triangles": 13020
+}

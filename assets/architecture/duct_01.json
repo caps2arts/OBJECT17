@@ -1,0 +1,10 @@
+{
+  "id": "duct_01",
+  "name": "Вентиляция с жалюзи",
+  "category": "architecture",
+  "source": "source_assets/blender/duct_01.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 1096
+}

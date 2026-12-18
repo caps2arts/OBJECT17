@@ -1,0 +1,10 @@
+{
+  "id": "terminal_02",
+  "name": "Стойка «Контур»",
+  "category": "equipment",
+  "source": "source_assets/blender/terminal_02.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 10235
+}

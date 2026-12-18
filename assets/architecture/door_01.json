@@ -1,0 +1,10 @@
+{
+  "id": "door_01",
+  "name": "Гермодверь Б–04",
+  "category": "architecture",
+  "source": "source_assets/blender/door_01.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 3448
+}

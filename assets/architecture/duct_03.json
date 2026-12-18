@@ -1,0 +1,10 @@
+{
+  "id": "duct_03",
+  "name": "Вытяжной вентилятор",
+  "category": "architecture",
+  "source": "source_assets/blender/duct_03.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 5108
+}

@@ -1,0 +1,10 @@
+{
+  "id": "pipe_05",
+  "name": "Тройник",
+  "category": "architecture",
+  "source": "source_assets/blender/pipe_05.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 2868
+}

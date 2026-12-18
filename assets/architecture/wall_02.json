@@ -1,0 +1,10 @@
+{
+  "id": "wall_02",
+  "name": "Кабельная секция",
+  "category": "architecture",
+  "source": "source_assets/blender/wall_02.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 4444
+}

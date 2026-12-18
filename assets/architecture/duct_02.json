@@ -1,0 +1,10 @@
+{
+  "id": "duct_02",
+  "name": "Угловой воздуховод",
+  "category": "architecture",
+  "source": "source_assets/blender/duct_02.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 664
+}

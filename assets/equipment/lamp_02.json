@@ -1,0 +1,10 @@
+{
+  "id": "lamp_02",
+  "name": "ЛСП с решёткой",
+  "category": "equipment",
+  "source": "source_assets/blender/lamp_02.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 1616
+}

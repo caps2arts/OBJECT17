@@ -1,0 +1,10 @@
+{
+  "id": "floor_01",
+  "name": "Мокрый пол с трапом",
+  "category": "architecture",
+  "source": "source_assets/blender/floor_01.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 1688
+}

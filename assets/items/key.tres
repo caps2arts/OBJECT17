@@ -1,0 +1,12 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/game/item.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/equipment/key.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "key"
+title = "Ключ Б–04"
+kind = 2
+description = "На бирке выбито «Б–04». Открывает кладовую за спиной у стартового поста."
+model = ExtResource("2")

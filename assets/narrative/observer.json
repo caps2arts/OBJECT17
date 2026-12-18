@@ -1,0 +1,10 @@
+{
+  "id": "observer",
+  "name": "Стереоскоп ОС–3",
+  "category": "narrative",
+  "source": "source_assets/blender/observer.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 17652
+}

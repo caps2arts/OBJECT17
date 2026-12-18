@@ -1,0 +1,40 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.348 - Forward+ - Using Device #0: Intel - Intel(R) Arc(TM) 140T GPU (8GB)
+
+PASS wing available
+pos (4.349987, -0.003262, -12.0)  hunter (14.0, 0.0, -12.0)  game
+PASS reach (4.0, 0.0, -12.0)
+PASS gaze halts hunt
+paths 784
+PASS advance when unseen
+PASS capture
+PASS return to checkpoint
+pos (8.749975, -0.002176, -12.0)  hunter (14.0, 0.0, -12.0)  game
+PASS reach (8.4, 0.0, -12.0)
+pos (8.41345, -0.002175, -17.8624)  hunter (11.32734, 0.0, -12.29357)  game
+PASS reach (8.4, 0.0, -17.5)
+pos (8.401908, -0.00216, -19.45739)  hunter (9.538412, 0.0, -12.78829)  game
+PASS reach (8.4, 0.0, -19.13)
+PASS ray first relay -> Подать питание на лифт
+PASS first powered
+PASS save in wing
+PASS restore in wing
+pos (11.34101, -0.003262, -19.89288)  hunter (14.0, 0.0, -12.0)  game
+PASS reach (11.0, 0.0, -19.92)
+pos (17.2779, -0.00218, -19.81032)  hunter (15.1022, 0.0, -12.17294)  game
+PASS reach (17.0, 0.0, -19.92)
+pos (19.89009, -0.002179, -19.20926)  hunter (17.9764, 0.0, -12.50528)  game
+PASS reach (19.6, 0.0, -19.17)
+PASS ray second relay -> Подать питание на лифт
+PASS fully powered
+pos (16.93138, -0.002163, -19.8328)  hunter (18.40633, 0.0, -12.7299)  game
+PASS reach (17.0, 0.0, -19.96)
+pos (13.69538, -0.002177, -19.97931)  hunter (18.40633, 0.0, -12.7299)  game
+PASS reach (14.0, 0.0, -20.0)
+pos (13.98224, -0.002176, -24.31933)  hunter (18.40633, 0.0, -12.7299)  game
+PASS reach (14.0, 0.0, -24.0)
+pos (13.9985, -0.00216, -27.36426)  hunter (18.76359, 0.0, -13.68278)  game
+PASS reach (14.0, 0.0, -27.04)
+PASS ray lift -> Вызвать лифт
+PASS escape
+WING failures 0

@@ -1,0 +1,10 @@
+{
+  "id": "terminal_01",
+  "name": "Терминал поста",
+  "category": "equipment",
+  "source": "source_assets/blender/terminal_01.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 9512
+}

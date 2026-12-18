@@ -1,0 +1,10 @@
+{
+  "id": "ceiling_01",
+  "name": "Плита перекрытия",
+  "category": "architecture",
+  "source": "source_assets/blender/ceiling_01.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 240
+}

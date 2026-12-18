@@ -1,0 +1,13 @@
+[gd_resource type="ORMMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/textures/cast_base.jpg" id="1"]
+[ext_resource type="Texture2D" path="res://assets/textures/cast_normal.jpg" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/cast_orm.jpg" id="3"]
+
+[resource]
+resource_name = "O17_cast"
+albedo_texture = ExtResource("1")
+normal_enabled = true
+normal_texture = ExtResource("2")
+orm_texture = ExtResource("3")
+texture_filter = 5

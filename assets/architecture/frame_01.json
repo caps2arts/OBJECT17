@@ -1,0 +1,10 @@
+{
+  "id": "frame_01",
+  "name": "Проём сектора Б",
+  "category": "architecture",
+  "source": "source_assets/blender/frame_01.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 764
+}

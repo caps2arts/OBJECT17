@@ -1,0 +1,10 @@
+{
+  "id": "cell",
+  "name": "Элемент питания",
+  "category": "equipment",
+  "source": "source_assets/blender/cell.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17",
+  "origin": "local",
+  "triangles": 1892
+}

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Script" path="res://scripts/game/item.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/equipment/cell.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+id = "cell"
+title = "Элемент питания"
+kind = 1
+description = "Запасной элемент ФС–17. При замене остаток заряда теряется."
+model = ExtResource("2")

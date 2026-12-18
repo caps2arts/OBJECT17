@@ -1,0 +1,10 @@
+{
+  "id": "wall_01",
+  "name": "Бетонная панель",
+  "category": "architecture",
+  "source": "source_assets/blender/wall_01.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 2704
+}

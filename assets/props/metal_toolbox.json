@@ -1,0 +1,11 @@
+{
+  "id": "metal_toolbox",
+  "name": "Metal Toolbox",
+  "category": "props",
+  "source": "source_assets/downloaded/metal_toolbox/metal_toolbox.gltf",
+  "author": "Mateusz Sadek",
+  "license": "CC0 1.0",
+  "origin": "download",
+  "triangles": 14228,
+  "url": "https://polyhaven.com/a/metal_toolbox"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "technician",
+  "name": "Дежурный сектора Б",
+  "category": "characters",
+  "source": "source_assets/blender/technician.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17",
+  "origin": "local",
+  "triangles": 11436
+}

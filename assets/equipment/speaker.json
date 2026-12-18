@@ -1,0 +1,10 @@
+{
+  "id": "speaker",
+  "name": "Рупорный громкоговоритель",
+  "category": "equipment",
+  "source": "source_assets/blender/speaker.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 2144
+}

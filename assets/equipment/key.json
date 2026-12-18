@@ -1,0 +1,10 @@
+{
+  "id": "key",
+  "name": "Ключ Б–04",
+  "category": "equipment",
+  "source": "source_assets/blender/key.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17",
+  "origin": "local",
+  "triangles": 1058
+}

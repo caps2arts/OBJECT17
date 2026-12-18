@@ -1,0 +1,10 @@
+{
+  "id": "gate_17",
+  "name": "Главный шлюз 17",
+  "category": "narrative",
+  "source": "source_assets/blender/gate_17.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 9069
+}

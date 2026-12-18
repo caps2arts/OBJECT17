@@ -1,0 +1,9 @@
+.godot/
+.local/
+*.log
+*.tmp
+*.blend[0-9]
+*.pck
+*.exe
+*.zip
+export_credentials.cfg

@@ -1,0 +1,10 @@
+{
+  "id": "logbook",
+  "name": "Журнал смены",
+  "category": "equipment",
+  "source": "source_assets/blender/logbook.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17",
+  "origin": "local",
+  "triangles": 488
+}

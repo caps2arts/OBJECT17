@@ -1,0 +1,10 @@
+{
+  "id": "beacon",
+  "name": "Аварийный маяк",
+  "category": "equipment",
+  "source": "source_assets/blender/beacon.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 3728
+}

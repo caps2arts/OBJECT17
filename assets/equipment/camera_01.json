@@ -1,0 +1,10 @@
+{
+  "id": "camera_01",
+  "name": "Камера КН–4",
+  "category": "equipment",
+  "source": "source_assets/blender/camera_01.blend",
+  "author": "OBJECT17",
+  "license": "OBJECT17 · PBR CC0",
+  "origin": "local",
+  "triangles": 2580
+}
